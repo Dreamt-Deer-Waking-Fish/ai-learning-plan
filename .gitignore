@@ -1,0 +1,33 @@
+# 环境变量与密钥（严禁提交任何 API Key）
+.env
+.env.*
+*.pem
+*.key
+
+# Python 虚拟环境与缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook 临时检查点
+.ipynb_checkpoints/
+
+# 模型权重、大型数据集与训练输出（仅保留代码与文档）
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.gguf
+checkpoints/
+wandb/
+logs/
+outputs/
+
+# 系统临时文件
+.DS_Store
+Thumbs.db
