@@ -57,7 +57,7 @@
 - [x] **文件 A — 标准实验启动模板**：[experiment_template.py](../../templates/experiment_template.py)（含 `seed_everything`、设备自动检测、先分层切分再进 `Pipeline` 的防泄露范式）
 - [x] **文件 B — 环境与算力一键自检**：[check_env.py](../../templates/check_env.py)（本地 WSL 与 Kaggle/魔搭通用的版本及 CUDA 矩阵乘法烟雾测试）
 - [x] **个人费曼《实验与避坑本》**：[实验与避坑本.md](../../实验与避坑本.md)（固定 6 列：`日期 | 模块与实验 | 核心原理/指标 | 踩坑/异常断层 | 排查信号与工程铁律 | D+3 / D+7 复盘`）
-- [x] **常用命令速查**：[指令.txt](../../指令.txt)（集中收录 `uv`、Jupyter 与可选 `.bashrc` 快捷函数）
+- [x] **常用命令速查**：[指令.md](../../指令.md)（集中收录 `uv`、Jupyter 与可选 `.bashrc` 快捷函数）
 
 ---
 
@@ -117,7 +117,7 @@ python "/mnt/e/刘李宏本科/long long/ai/templates/check_env.py"
 - [ ] 确认 `check_env.py` 检出 `RTX 5060` 且 `CUDA 矩阵乘法烟雾测试通过`。*(注：Week 1–2 全部在轻薄本 CPU + Kaggle 即可完成，今晚若不在 5060 电脑旁完全不影响明天 Day 1 启动。)*
 
 ### 6. （可选）追加快捷指令到 `~/.bashrc`
-参考 [指令.txt](../../指令.txt) 第 6 节，可将 `aidir`、`aienv` 与 `newexp` 追加到 `~/.bashrc`（不会与算法目录的 `cpdir`/`newcpp`/`run`/`gpp` 冲突）。
+参考 [指令.md](../../指令.md) 第 4 节，可将 `aidir`、`aienv` 与 `newexp` 追加到 `~/.bashrc`（不会与算法目录的 `cpdir`/`newcpp`/`run`/`gpp` 冲突）。
 
 ---
 

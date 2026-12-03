@@ -18,7 +18,7 @@
 │   ├── experiment_template.py        # 可复现 ML / PyTorch 标准实验启动模板
 │   └── check_env.py                  # 本地 WSL / RTX 5060 / 云端 GPU 一键自检脚本
 ├── 实验与避坑本.md                    # 固定 6 列费曼实验与避坑记录本
-├── 指令.txt                          # WSL + uv + RTX 5060 (cu128) + Kaggle 常用命令速查
+├── 指令.md                           # WSL + uv + RTX 5060 (cu128) + Kaggle 常用命令速查
 └── .vscode/
     └── settings.json                 # VS Code 编辑器统一配置
 ```
